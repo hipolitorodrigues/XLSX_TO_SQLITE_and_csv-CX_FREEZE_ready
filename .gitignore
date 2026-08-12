@@ -1,0 +1,5 @@
+# Caches do Python e arquivos compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
