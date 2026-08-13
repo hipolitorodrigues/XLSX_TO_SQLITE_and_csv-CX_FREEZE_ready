@@ -1,4 +1,4 @@
-# Spreadsheet & Data Toolkit
+# Spreadsheet & Data Toolkit (Portable with cx_Freeze)
 
 This package contains an integrated suite of Python applications designed for fast, secure data file conversion.
 
@@ -106,4 +106,5 @@ All interfaces operate similarly and intuitively:
 * **Integrated Pipeline (XLSX > CSV > SQLite):** The app runs the same strict formatting routine as the XLSX to CSV converter, saving data to temporary CSV files in the project folder.
 * **Database Import:** Reads the newly created CSV files and inserts them as tables into the selected SQLite database. If the original spreadsheet has multiple worksheets, each sheet is mapped to a separate table in the database (e.g., `Dim_Client_data` and `Dim_Client_Sheet1`).
 * **Safe Cleanup:** After importing tables, the application **deletes only the temporary CSV files generated during that execution**. No pre-existing CSV files in the user's folder will be deleted or modified.
+
 
