@@ -1,0 +1,8 @@
+# Exclude virtual environment and external tools from statistics
+env01/** linguist-vendored
+#tools/** linguist-vendored
+assets/** linguist-vendored
+
+# Globally exclude HTML files from statistics
+*.html linguist-detectable=false
+**/*.html linguist-detectable=false
